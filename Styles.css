@@ -1,0 +1,342 @@
+﻿
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+   
+      
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+header {
+    background-color: rgba(13, 71, 161, 0.85);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+header nav ul li a {
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+header nav ul li a:hover,
+header nav ul li a.active {
+    background-color: #ff9800;
+    color: white;
+}
+.products-hero, .prices-hero, .contact-hero {
+    text-align: center;
+    color: white;
+    padding: 120px 20px;
+    position: relative;
+}
+.hero-box {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    padding: 40px;
+    border-radius: 15px;
+}
+.hero h1, .products-hero h1, .prices-hero h1, .contact-hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.hero p, .products-hero p, .prices-hero p, .contact-hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.hero-button, .button {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.hero-button:hover, .button:hover {
+    background-color: #e68900;
+}
+section {
+    padding: 20px 20px;
+    max-width: 1472px;
+    margin: auto;
+}
+.box {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+h2.boxed-title {
+    color: #0d47a1;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 36px;
+}
+ .features-grid, .industries-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+}
+.about-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+
+}
+
+.about-text, .about-image, .feature-card, .industry-card, .contact-cta {
+    flex: 1 1 300px;
+}
+
+.products-preview {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.about-image img .feature-card img, .industry-card img, .product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+ .product-price img{
+     width: 45%;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;
+ }
+.trusted-logos {
+    display: flex;            
+    justify-content: center;    
+    align-items: center;       
+    gap: 40px;                
+    padding: 20px;           
+
+}
+.trusted-logos img {
+    width: 100px;            
+    height: 18vh;               
+   /* object-fit: contain;      
+    transition: transform 0.3s, opacity 0.3s; 
+    opacity: 0.9;   */          
+}
+
+.feature-card, .industry-card {
+    padding: 10px;
+    text-align: center;
+}
+
+.feature-card h3, .industry-card h3 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+/*.feature-card p, .industry-card p {
+    color: #333;
+}*/
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background-color: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.product-card h3 {
+    margin-top: 15px;
+    color: #0d47a1;
+}
+
+.product-price {
+    background-color: rgba(255,255,255,0.9);
+    padding: 30px;
+    margin-top: 50px;
+    border-radius: 15px;
+}
+.product-highlights ul  {
+    list-style: disc inside;
+    margin-top: 15px;
+}
+.contact-form label {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #0d47a1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #ff9800;
+}
+
+.contact-info, .social-media, .faq-section, .contact-cta {
+    background-color: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.social-media ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+}
+
+.social-media ul li a {
+    font-weight: bold;
+    color: #0d47a1;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-media ul li a:hover {
+    color: #ff9800;
+}
+/*.faq-item h3 {
+    margin-top: 15px;
+}
+
+.faq-item p {
+    margin-left: 15px;
+}*/
+
+.map-section iframe {
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+}
+.contact-cta {
+    text-align: center;
+    font-size: 20px;
+    background-color: rgba(0,0,0,0.4);
+    color: white;
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+@media (max-width: 1200px) {
+   /*.about-container, .features-grid, .industries-grid {
+        flex-direction: column;
+    }
+    
+   header nav ul {
+        flex-direction: column;
+        gap: 50px;
+    }
+    
+    .hero h1 {
+        font-size: 36px;
+    }
+    
+   .hero p {
+        font-size: 18px;
+    }*/
+}
+.hero{
+  background-image: url('NextGen.Robotics/background.jpg'); 
+ 
+    display: flex;
+    justify-content: center;      
+    align-items: center;         
+    text-align: center;
+    /* background-repeat: no-repeat; 
+     background-position: center; */
+     background-size: cover;
+     color: #fff;  
+     height:90vh; 
+     width:100%;   
+   /* position: relative;     
+    flex-direction: column; */   
+}
+
+.add-to-cart,.buy-now {
+    background-color: #ff6600;  
+    color: #fff;              
+   border: none;            
+   padding: 12px 25px;         
+    border-radius: 8px;       
+    font-size: 16px;          
+    font-weight: bold;         
+    cursor: pointer;            
+   transition: all 0.3s ease;  
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+
+.products-hero, .prices-hero, .contact-hero {
+    background-image: url('NextGen.Robotics/background.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* background-repeat: no-repeat; 
+     background-position: center; */
+    background-size: cover;
+    color: #fff;
+    height: 60vh;
+    width: 100%;
+    /* position: relative;     
+    flex-direction: column; */
+}
+
+   
+
+
+
+   
+
+
+
+
