@@ -14,9 +14,9 @@ All pages were made using only HTML, CSS, and JavaScript without any backend. Th
 ## Group Members & Contributions
 We worked as a group of three, and each member completed a specific part of the project:
 
-- Umar Usman  – Created the *Home Page* and handled the main layout and design structure.  
-- Abdullah Matloob – Built the *Products Page* with product images, details, and specifications, and also made the *Prices Page*.  
-- Mujeeb – Made the *Contact Page*, added the form, and embedded the Google Map.
+- Umar Usman (Roll No: 25F-3101)  – Created the *Home Page* and handled the main layout and design structure.  
+- Abdullah Matloob (Roll No: 25F-3079) – Built the *Products Page* with product images, details, and specifications, and also made the *Prices Page*.  
+- Mujeeb (Roll No: 25F-3031)– Made the *Contact Page*, added the form, and embedded the Google Map.
 
 All three members collaborated to adjust styling, fix small issues, and make sure the pages connect properly.
 
